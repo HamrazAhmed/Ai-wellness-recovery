@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">AI Wellness &amp; Recovery</string>
+    <string name="tagline">Your private wellness dashboard</string>
+    <string name="disclaimer_indicator">App-generated wellness indicator — not a medical measurement.</string>
+    <string name="disclaimer_recovery">Estimated from your logs. Not a clinical measurement.</string>
+    <string name="disclaimer_ai">AI-generated wellness suggestions. Not medical advice.</string>
+    <string name="serious_symptoms_advice">If you feel unwell or are worried about your health, consider talking to a healthcare professional.</string>
+    <string name="error_offline">Couldn\'t connect. Your saved data is still available offline.</string>
+    <string name="error_ai">We couldn\'t analyze this right now. Please try again.</string>
+    <string name="error_backup">Backup couldn\'t be completed. Check your connection and try again.</string>
+    <string name="error_restore">This backup couldn\'t be verified or is incompatible with this app version.</string>
+    <string name="error_google_auth">We couldn\'t sign you in with Google. Please try again.</string>
+    <string name="empty_home_new_user">Your wellness journey starts here. Log your first sleep, water intake, or workout to start building your dashboard.</string>
+    <string name="empty_history">No history yet. Your completed activities will appear here.</string>
+    <string name="empty_ai_insufficient">We need a little more data before we can provide useful insights.</string>
+</resources>

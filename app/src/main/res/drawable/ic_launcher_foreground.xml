@@ -1,0 +1,46 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Centered within 66dp zone: (21,21) to (87,87), center is (54,54) -->
+    <!-- Soft circular badge -->
+    <path
+        android:pathData="M54,54m-27,0a27,27 0 1,0 54,0a27,27 0 1,0 -54,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="27"
+                android:endX="54"
+                android:endY="81"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#337FD1C7" />
+                <item android:offset="1.0" android:color="#1A2F6F6B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Stylized Heart + Droplet Contour -->
+    <path
+        android:pathData="M54,76 C46,69 35,59 35,46 C35,38.5 40.5,33 48,33 C51.5,33 53.5,34.5 54,35.5 C54.5,34.5 56.5,33 60,33 C67.5,33 73,38.5 73,46 C73,59 62,69 54,76 Z"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#1AFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Vital Pulse / Recovery Wave across heart center -->
+    <path
+        android:pathData="M37,49 L47,49 L50,42 L55,57 L59,47 L62,51 L71,51"
+        android:strokeWidth="3.2"
+        android:strokeColor="#7FD1C7"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Small Sparkle / AI accent dot at top right -->
+    <path
+        android:pathData="M70,30 L71.5,34 L75.5,35.5 L71.5,37 L70,41 L68.5,37 L64.5,35.5 L68.5,34 Z"
+        android:fillColor="#7FD1C7" />
+</vector>
